@@ -1,0 +1,94 @@
+.page {
+  background: #f5f6fb;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) 360px;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  border: 1px solid #eef0f6;
+}
+
+.sidebar {
+  padding: 16px;
+}
+
+.formArea {
+  padding: 20px;
+}
+
+.preview {
+  padding: 16px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.stepWrap {
+  margin-top: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pill {
+  background: #efeafe;
+  color: #5b3df5;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.previewEmpty {
+  padding: 32px;
+  text-align: center;
+  color: #9aa0ac;
+  border: 1px dashed #e5e7eb;
+  border-radius: 12px;
+  background: #fafbff;
+}
+
+.previewItem {
+  border: 1px solid #eef0f6;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.formFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+}
+
+.formButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.tableWrap {
+  max-height: 420px;
+  overflow: hidden;
+}
